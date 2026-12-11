@@ -1,5 +1,7 @@
 # Disproof of Problem 16 (Conjecture 4) from Bandura & Skaskiv (2015)
 
+[![unsolved-science PR #4912](https://img.shields.io/badge/unsolved--science-PR%20%234912-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4912)
+
 Standalone, first-principles **Lean 4 (`v4.36.0`, `Init`-only, zero external imports)** formalization and Python verification of the negative resolution of **Problem 16 (Conjecture 4, p. 108)** from A. I. Bandura and O. B. Skaskiv, *Open problems for entire functions of bounded index in direction*, *Matematychni Studii* **43**(1), 2015, pp. 103–109 (`FORM-20199`, DOI: `10.15330/ms.43.1.103-109`).
 
 ## Problem Statement (p. 108)
