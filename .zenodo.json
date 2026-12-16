@@ -1,0 +1,16 @@
+{
+  "title": "Disproof of Problem 16 (Conjecture 4) from Bandura & Skaskiv (2015)",
+  "description": "Standalone, first-principles Lean 4 (v4.36.0, Init-only, zero external imports) formalization and Python verification of the negative resolution of Problem 16 (Conjecture 4, p. 108) from A. I. Bandura and O. B. Skaskiv, Open problems for entire functions of bounded index in direction, Matematychni Studii 43(1), 2015, pp. 103–109 (FORM-20199, DOI: 10.15330/ms.43.1.103-109).",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ]
+}
